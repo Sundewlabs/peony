@@ -2,25 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peony Support</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peony: private period and cycle tracker</title>
+<meta name="description" content="A calm, private period and cycle tracker for iPhone. Everything you log stays on your phone: no account, no ads, no tracking.">
+<meta name="theme-color" content="#F5E8E0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1D1616" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="landing">
+<header class="nav">
+  <a class="mark" href="./">Peony</a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+
 <main>
-<h1>Peony</h1>
-<p class="muted">A private period and cycle tracker for iPhone. Everything stays on your phone.</p>
+  <section class="hero">
+    <p class="eyebrow fade">Period and cycle tracker</p>
+    <!-- One short promise. Put the last word or two in <em> for the accent colour. -->
+    <h1 class="split">Your cycle. <em>Only yours.</em></h1>
+    <p class="lede fade">A calm tracker for your period, ovulation and everything in between. What you log stays on your iPhone: no account, no servers, no tracking.</p>
+    <span class="cta fade" data-magnet>Coming soon to the App Store</span>
+    <span class="scroll-hint fade">Scroll</span>
+  </section>
 
-<h2>Contact</h2>
-<p>Email <a href="mailto:sundewlabs@gmail.com">sundewlabs@gmail.com</a> and we'll reply as soon as we can.</p>
+  <!-- Words that carry the app's world: produce, game pieces, body areas... 6 items, written twice for the loop. Delete the block if nothing fits. -->
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>Period</span><span>Temperature</span><span>Mucus</span><span>LH tests</span><span>Mood</span><span>Symptoms</span>
+    <span>Period</span><span>Temperature</span><span>Mucus</span><span>LH tests</span><span>Mood</span><span>Symptoms</span>
+  </div></div>
 
-<h2>Common questions</h2>
-<p><strong>Where is my data?</strong> Only on your iPhone. There's no account and no cloud copy, so make a backup in Settings › Export backup now and then.</p>
-<p><strong>I got a new phone.</strong> Export a backup on the old phone, send it to yourself, then use Settings › Restore from backup on the new one. Restoring your whole iPhone from an iCloud or computer backup also brings Peony's data across.</p>
-<p><strong>Does Peony cost anything?</strong> No. Every feature is free.</p>
-<p><strong>Are predictions safe to use as contraception?</strong> No. They are estimates, not a method of contraception or medical advice.</p>
+  <section class="story" id="story">
+    <div class="pin">
+      <div class="copy">
+        <article class="chapter on">
+          <div class="num">01 / 05</div>
+          <h2>Your cycle at a glance</h2>
+          <p>Cycle day, phase and your next period on one calm ring. Predictions learn your own cycle, weighting recent months more.</p>
+        </article>
+        <article class="chapter">
+          <div class="num">02 / 05</div>
+          <h2>Log in seconds</h2>
+          <p>Tap a tile to log temperature, mucus, an LH test, symptoms, mood, sex or a note. Your period is in the same row.</p>
+        </article>
+        <article class="chapter">
+          <div class="num">03 / 05</div>
+          <h2>Every day, month by month</h2>
+          <p>Past and predicted periods and your fertile window on one calendar, so planning ahead is easy.</p>
+        </article>
+        <article class="chapter">
+          <div class="num">04 / 05</div>
+          <h2>See the whole cycle</h2>
+          <p>Temperature, LH tests and mucus on one chart. When they confirm ovulation, your next-period date gets sharper.</p>
+        </article>
+        <article class="chapter">
+          <div class="num">05 / 05</div>
+          <h2>Read LH strips with your camera</h2>
+          <p>Photograph a test strip and Peony reads it on your iPhone. The photo is never uploaded.</p>
+        </article>
+      </div>
+      <div class="phone" aria-hidden="true"><div class="screen">
+        <img class="on" src="img/1-today.jpg" alt="">
+        <img  src="img/2-log.jpg" alt="" loading="lazy">
+        <img  src="img/3-calendar.jpg" alt="" loading="lazy">
+        <img  src="img/4-insights.jpg" alt="" loading="lazy">
+        <img  src="img/5-strip.jpg" alt="" loading="lazy">
+      </div></div>
+      <div class="progress" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+    </div>
+  </section>
 
-<footer class="muted"><a href="privacy.html">Privacy Policy</a></footer>
+  <section class="promise">
+    <h2 class="split">What it doesn't do</h2>
+    <ul>
+      <!-- Three privacy or scope promises taken from APP_STORE.md "What it doesn't do" and the privacy answers. Only claims the code backs up. -->
+      <li class="fade"><strong>No account</strong><span>Open the app and start logging. There is nothing to sign up for.</span></li>
+      <li class="fade"><strong>No ads or tracking</strong><span>No analytics, advertising or third-party code that sees your data.</span></li>
+      <li class="fade"><strong>Nothing leaves your phone</strong><span>Predictions, charts and strip readings are all worked out on your iPhone. Lock it with Face ID.</span></li>
+    </ul>
+  </section>
+
+  <section class="closing">
+    <h2 class="split">Calm, private and <em>free.</em></h2>
+    <span class="cta fade" data-magnet>Coming soon to the App Store</span>
+  </section>
 </main>
+
+<section class="help">
+  <h2>Questions?</h2>
+  <p>Email <a href="mailto:sundewlabs@gmail.com">sundewlabs@gmail.com</a> &middot; <a href="support.html">Common questions</a></p>
+</section>
+
+<footer>
+  <span>Peony. Predictions are estimates, not contraception or medical advice.</span>
+  <span><a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy policy</a></span>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
