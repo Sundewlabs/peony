@@ -28,7 +28,7 @@ img { display: block; max-width: 100%; }
 .nav nav a:hover { color: var(--ink); }
 
 /* Reveal: words rise from a mask */
-.split .w { display: inline-block; overflow: hidden; vertical-align: top; }
+.split .w { display: inline-block; overflow: hidden; vertical-align: top; padding: .02em .12em .22em .04em; margin: -.02em -.12em -.22em -.04em; } /* mask room for descenders and italic overhang */
 .split .w > span { display: inline-block; transform: translateY(105%); transition: transform 1s var(--ease); }
 .split.in .w > span { transform: none; }
 .fade { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
