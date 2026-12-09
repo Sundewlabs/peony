@@ -38,7 +38,7 @@ img { display: block; max-width: 100%; }
 .hero { min-height: 92svh; display: grid; align-content: center; padding: 6vh var(--gutter) 4vh; position: relative; }
 .eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 18px; }
 .hero h1 { font: 400 clamp(52px, 11vw, 168px)/.92 var(--serif); letter-spacing: -.03em; margin: 0; max-width: 11ch; }
-.hero h1 em { font-style: italic; color: var(--accent); }
+.hero h1 em { font-style: italic; color: var(--accent); white-space: nowrap; }
 .hero p.lede { max-width: 34ch; font-size: clamp(18px, 2vw, 22px); color: var(--muted); margin: 28px 0 0; }
 .cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 32px; padding: 14px 22px; border-radius: 999px;
   background: var(--accent); color: var(--ground); text-decoration: none; font-weight: 600; width: max-content;
